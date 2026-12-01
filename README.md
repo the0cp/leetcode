@@ -194,6 +194,7 @@ The list is sorted by problem number.
 - [1161. Maximum Level Sum of a Binary Tree](src/1161.Maximum-Level-Sum-of-a-Binary-Tree.cpp)
 - [1179. Reformat Department Table](src/1179.Reformat-Department-Table.sql)
 - [1189. Maximum Number of Balloons](src/1189.Maximum-Number-of-Balloons.cpp)
+- [1201. Ugly Number III](src/1201.Ugly-Number-III.cpp)
 - [1207. Unique Number of Occurrences](src/1207.Unique-Number-of-Occurrences.cpp)
 - [1218. Longest Arithmetic Subsequence of Given Difference](src/1218.Longest-Arithmetic-Subsequence-of-Given-Difference.cpp)
 - [1261. Find Elements in a Contaminated Binary Tree](src/1261.Find-Elements-in-a-Contaminated-Binary-Tree.cpp)
